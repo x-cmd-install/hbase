@@ -14,11 +14,11 @@ x install hbase
 
 ## Code insight
 
-Total: **1,151,715** lines of code across **5851** files in the top 5 languages.
+Total: **1,152,125** lines of code across **5854** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 933,426 | 258,012 | 150,745 | 5445 |
+| Java | 933,836 | 258,177 | 150,809 | 5448 |
 | Html | 51,029 | 300 | 252 | 17 |
 | Python | 30,401 | 829 | 3,883 | 43 |
 | Xml | 23,964 | 3,710 | 315 | 107 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (3/10) — branch protection is not maximal on development and all release branches
+- **Signed-Releases** (-1/10) — no releases found
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `rel/2.6.7` (2026-10-14)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 5,572 · **Forks**: 3,405 · **Open issues**: 0 · **Contributors**: 527
+- **Stars**: 5,571 · **Forks**: 3,405 · **Open issues**: 0 · **Contributors**: 527
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 7053 · **Open PRs**: 419 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21408
+- **Releases**: 56 · **Merged PRs**: 7055 · **Open PRs**: 422 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 78 | 32 | 0 | 0 | 48 |
-| last60d | 2026-10-01 | 2 | 153 | 48 | 0 | 0 | 100 |
-| 90d | 2026-09-01 | 2 | 236 | 63 | 0 | 0 | 150 |
-| last180d | 2026-06-03 | 4 | 472 | 91 | 0 | 0 | 286 |
-| 360d | 2025-12-05 | 6 | 1166 | 132 | 0 | 0 | 625 |
-| last720d | 2024-12-10 | 12 | 1998 | 195 | 0 | 0 | 1033 |
+| 30d | 2026-11-01 | 0 | 79 | 35 | 0 | 0 | 51 |
+| last60d | 2026-10-02 | 2 | 151 | 51 | 0 | 0 | 103 |
+| 90d | 2026-09-02 | 2 | 227 | 66 | 0 | 0 | 153 |
+| last180d | 2026-06-04 | 4 | 471 | 94 | 0 | 0 | 289 |
+| 360d | 2025-12-06 | 6 | 1164 | 135 | 0 | 0 | 628 |
+| last720d | 2024-12-11 | 12 | 2000 | 197 | 0 | 0 | 1028 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for hbase lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:30:45Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:55:50Z._
