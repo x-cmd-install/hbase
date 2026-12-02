@@ -2,12 +2,12 @@ about:
   description: "Apache HBase"
   license: Apache-2.0
   homepage: https://hbase.apache.org/
-  head: 83349f1
+  head: 4066216
   archived: false
   latestVersion: "rel/2.6.7"
   latestRelease: "rel/2.6.7"
   latestPrerelease: "rel/3.0.0-beta-2"
-  collectedAt: 2026-12-01T17:54:06Z
+  collectedAt: 2026-12-02T22:15:09Z
 timeline:
   created: 2014-05-23
   lastCommit: 2026-12-01
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 5571
   watcher: 376
-  fork: 3405
+  fork: 3403
   release: 56
   contributor: 527
-  pullRequest: 8924
+  pullRequest: 8929
   issue: 0
 language:
   Java: 46821234
@@ -47,63 +47,63 @@ language:
 totalBytes: 54135862
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
-    mergedPR: 79
-    openPR: 35
+    mergedPR: 81
+    openPR: 37
     closedIssue: 0
     openIssue: 0
-    commit: 51
+    commit: 52
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 2
-    mergedPR: 151
-    openPR: 51
+    mergedPR: 153
+    openPR: 53
     closedIssue: 0
     openIssue: 0
-    commit: 103
+    commit: 104
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 2
-    mergedPR: 227
-    openPR: 66
+    mergedPR: 228
+    openPR: 65
     closedIssue: 0
     openIssue: 0
-    commit: 153
+    commit: 154
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 4
-    mergedPR: 471
-    openPR: 94
+    mergedPR: 467
+    openPR: 96
     closedIssue: 0
     openIssue: 0
-    commit: 289
+    commit: 290
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 6
-    mergedPR: 1164
-    openPR: 135
+    mergedPR: 1165
+    openPR: 137
     closedIssue: 0
     openIssue: 0
-    commit: 628
+    commit: 629
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 12
-    mergedPR: 2000
-    openPR: 197
+    mergedPR: 2002
+    openPR: 199
     closedIssue: 0
     openIssue: 0
-    commit: 1028
+    commit: 1029
 total:
   release: 56
-  mergedPR: 7055
-  openPR: 422
+  mergedPR: 7058
+  openPR: 424
   closedIssue: 0
   openIssue: 0
-  commit: 21410
+  commit: 21411
 ---
 path: /home/runner/.x-repo/github.com/apache/hbase
-collectedAt: 2026-12-01T17:55:25Z
+collectedAt: 2026-12-02T22:16:49Z
 loc:
   Java:
     code: 933836
@@ -131,7 +131,7 @@ loc:
     blanks: 3233
     files: 239
   Json:
-    code: 15312
+    code: 15432
     comments: 0
     blanks: 4
     files: 16
@@ -271,7 +271,7 @@ loc:
     blanks: 248
     files: 18
 total:
-  code: 1152899
+  code: 1153019
   comments: 284246
   blanks: 170873
   files: 6237
