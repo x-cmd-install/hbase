@@ -14,7 +14,7 @@ x install hbase
 
 ## Code insight
 
-Total: **1,152,125** lines of code across **5854** files in the top 5 languages.
+Total: **1,152,245** lines of code across **5854** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,571 · **Forks**: 3,405 · **Open issues**: 0 · **Contributors**: 527
+- **Stars**: 5,571 · **Forks**: 3,403 · **Open issues**: 0 · **Contributors**: 527
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 7055 · **Open PRs**: 422 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21410
+- **Releases**: 56 · **Merged PRs**: 7058 · **Open PRs**: 424 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21411
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 79 | 35 | 0 | 0 | 51 |
-| last60d | 2026-10-02 | 2 | 151 | 51 | 0 | 0 | 103 |
-| 90d | 2026-09-02 | 2 | 227 | 66 | 0 | 0 | 153 |
-| last180d | 2026-06-04 | 4 | 471 | 94 | 0 | 0 | 289 |
-| 360d | 2025-12-06 | 6 | 1164 | 135 | 0 | 0 | 628 |
-| last720d | 2024-12-11 | 12 | 2000 | 197 | 0 | 0 | 1028 |
+| 30d | 2026-11-02 | 0 | 81 | 37 | 0 | 0 | 52 |
+| last60d | 2026-10-03 | 2 | 153 | 53 | 0 | 0 | 104 |
+| 90d | 2026-09-03 | 2 | 228 | 65 | 0 | 0 | 154 |
+| last180d | 2026-06-05 | 4 | 467 | 96 | 0 | 0 | 290 |
+| 360d | 2025-12-07 | 6 | 1165 | 137 | 0 | 0 | 629 |
+| last720d | 2024-12-12 | 12 | 2002 | 199 | 0 | 0 | 1029 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for hbase lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:55:50Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:17:14Z._
