@@ -1,191 +1,3 @@
-- repo: homebrew
-  srcname: hbase
-  visiblename: hbase
-  version: 3.0.0
-  origversion: null
-  status: newest
-  summary: 'Hadoop database: a distributed, scalable, big data store'
-- repo: nix_stable_24_05
-  srcname: hbase
-  visiblename: hbase
-  version: 2.5.4
-  origversion: null
-  status: legacy
-  summary: A distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: aur
-  srcname: hbase
-  binname: hbase
-  visiblename: hbase
-  version: 2.6.2
-  origversion: 2.6.2-1
-  status: outdated
-  summary: HBase - the Hadoop database
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - Apache
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: hbase3
-  visiblename: hbase
-  version: 3.0.0-alpha3
-  origversion: 3.0.0-alpha-3
-  status: outdated
-  summary: A distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: hbase_2_4
-  visiblename: hbase
-  version: 2.4.17
-  origversion: null
-  status: legacy
-  summary: A distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: hbase
-  visiblename: hbase
-  version: 2.6.0
-  origversion: null
-  status: legacy
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: hbase3
-  visiblename: hbase
-  version: 3.0.0-beta1
-  origversion: 3.0.0-beta-1
-  status: outdated
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: hbase_2_4
-  visiblename: hbase
-  version: 2.4.18
-  origversion: null
-  status: legacy
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: hbase_2_5
-  visiblename: hbase
-  version: 2.5.9
-  origversion: null
-  status: legacy
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: hbase
-  visiblename: hbase
-  version: 2.6.2
-  origversion: null
-  status: legacy
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: hbase3
-  visiblename: hbase
-  version: 3.0.0-beta1
-  origversion: 3.0.0-beta-1
-  status: outdated
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: hbase_2_4
-  visiblename: hbase
-  version: 2.4.18
-  origversion: null
-  status: legacy
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: hbase_2_5
-  visiblename: hbase
-  version: 2.5.11
-  origversion: null
-  status: legacy
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: hbase
-  visiblename: hbase
-  version: 2.6.2
-  origversion: null
-  status: legacy
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: hbase3
-  visiblename: hbase
-  version: 3.0.0-beta1
-  origversion: 3.0.0-beta-1
-  status: outdated
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: hbase_2_4
-  visiblename: hbase
-  version: 2.4.18
-  origversion: null
-  status: legacy
-  summary: Distributed, scalable, big data store
-  maintainers:
-    - me@illustris.tech
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: nix_stable_25_11
   srcname: hbase_2_5
   visiblename: hbase
@@ -271,6 +83,90 @@
     - Apache-2.0
   vulnerable: true
 - repo: nix_stable_26_05
+  srcname: hbase_2_5
+  visiblename: hbase
+  version: 2.5.11
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: hbase
+  visiblename: hbase
+  version: 2.6.2
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: hbase2
+  visiblename: hbase
+  version: 2.6.2
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: hbase_2_6
+  visiblename: hbase
+  version: 2.6.2
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: hbase3
+  visiblename: hbase
+  version: 3.0.0-beta1
+  origversion: 3.0.0-beta-1
+  status: outdated
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: hbase_3_0
+  visiblename: hbase
+  version: 3.0.0-beta1
+  origversion: 3.0.0-beta-1
+  status: outdated
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: hbase_2_4
+  visiblename: hbase
+  version: 2.4.18
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_26_11
   srcname: hbase_2_5
   visiblename: hbase
   version: 2.5.11
@@ -476,4 +372,192 @@
   summary: open source, non-relational, distributed database system
   licenses:
     - Apache License 2.0
+  vulnerable: true
+- repo: homebrew
+  srcname: hbase
+  visiblename: hbase
+  version: 3.0.0
+  origversion: null
+  status: newest
+  summary: 'Hadoop database: a distributed, scalable, big data store'
+- repo: aur
+  srcname: hbase
+  binname: hbase
+  visiblename: hbase
+  version: 2.6.2
+  origversion: 2.6.2-1
+  status: outdated
+  summary: HBase - the Hadoop database
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - Apache
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: hbase
+  visiblename: hbase
+  version: 2.5.4
+  origversion: null
+  status: legacy
+  summary: A distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: hbase3
+  visiblename: hbase
+  version: 3.0.0-alpha3
+  origversion: 3.0.0-alpha-3
+  status: outdated
+  summary: A distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: hbase_2_4
+  visiblename: hbase
+  version: 2.4.17
+  origversion: null
+  status: legacy
+  summary: A distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: hbase
+  visiblename: hbase
+  version: 2.6.0
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: hbase3
+  visiblename: hbase
+  version: 3.0.0-beta1
+  origversion: 3.0.0-beta-1
+  status: outdated
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: hbase_2_4
+  visiblename: hbase
+  version: 2.4.18
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: hbase_2_5
+  visiblename: hbase
+  version: 2.5.9
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: hbase
+  visiblename: hbase
+  version: 2.6.2
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: hbase3
+  visiblename: hbase
+  version: 3.0.0-beta1
+  origversion: 3.0.0-beta-1
+  status: outdated
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: hbase_2_4
+  visiblename: hbase
+  version: 2.4.18
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: hbase_2_5
+  visiblename: hbase
+  version: 2.5.11
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: hbase
+  visiblename: hbase
+  version: 2.6.2
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: hbase3
+  visiblename: hbase
+  version: 3.0.0-beta1
+  origversion: 3.0.0-beta-1
+  status: outdated
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: hbase_2_4
+  visiblename: hbase
+  version: 2.4.18
+  origversion: null
+  status: legacy
+  summary: Distributed, scalable, big data store
+  maintainers:
+    - me@illustris.tech
+  licenses:
+    - Apache-2.0
   vulnerable: true
