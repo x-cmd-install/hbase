@@ -47,22 +47,31 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,574 · **Forks**: 3,402 · **Open issues**: 0 · **Contributors**: 528
+- **Stars**: 5,573 · **Forks**: 3,402 · **Open issues**: 0 · **Contributors**: 528
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 7110 · **Open PRs**: 468 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21434
+- **Releases**: 56 · **Merged PRs**: 7110 · **Open PRs**: 482 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 98 | 78 | 0 | 0 | 66 |
-| last60d | 2026-10-12 | 2 | 189 | 92 | 0 | 0 | 120 |
-| 90d | 2026-09-12 | 2 | 259 | 106 | 0 | 0 | 170 |
-| last180d | 2026-06-14 | 4 | 486 | 138 | 0 | 0 | 300 |
-| 360d | 2025-12-16 | 6 | 1194 | 180 | 0 | 0 | 643 |
-| last720d | 2024-12-21 | 12 | 2036 | 243 | 0 | 0 | 1047 |
+| 30d | 2026-11-12 | 0 | 93 | 92 | 0 | 0 | 66 |
+| last60d | 2026-10-13 | 2 | 182 | 106 | 0 | 0 | 120 |
+| 90d | 2026-09-13 | 2 | 259 | 120 | 0 | 0 | 170 |
+| last180d | 2026-06-15 | 4 | 485 | 151 | 0 | 0 | 300 |
+| 360d | 2025-12-17 | 6 | 1189 | 194 | 0 | 0 | 643 |
+| last720d | 2024-12-22 | 12 | 2036 | 257 | 0 | 0 | 1047 |
+
+## Distribution status
+
+Reported by **47** distros on [repology.org](https://repology.org/project/hbase). **1** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.0.0` | ✅ latest |
+| Nix unstable | `2.6.2` | 🪦 legacy |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for hbase lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:06:55Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:17:12Z._
