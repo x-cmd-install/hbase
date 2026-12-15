@@ -14,11 +14,11 @@ x install hbase
 
 ## Code insight
 
-Total: **1,155,536** lines of code across **5865** files in the top 5 languages.
+Total: **1,156,138** lines of code across **5868** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 937,301 | 258,757 | 151,436 | 5459 |
+| Java | 937,903 | 258,809 | 151,490 | 5462 |
 | Html | 51,029 | 300 | 252 | 17 |
 | Python | 30,401 | 829 | 3,883 | 43 |
 | Xml | 23,964 | 3,710 | 315 | 107 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `rel/2.6.7` (2026-10-14)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 5,574 · **Forks**: 3,402 · **Open issues**: 0 · **Contributors**: 528
+- **Stars**: 5,576 · **Forks**: 3,403 · **Open issues**: 0 · **Contributors**: 528
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 7112 · **Open PRs**: 486 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21436
+- **Releases**: 56 · **Merged PRs**: 7118 · **Open PRs**: 488 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21438
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 85 | 95 | 0 | 0 | 53 |
-| last60d | 2026-10-15 | 0 | 175 | 107 | 0 | 0 | 107 |
-| 90d | 2026-09-15 | 2 | 258 | 123 | 0 | 0 | 162 |
-| last180d | 2026-06-17 | 4 | 470 | 154 | 0 | 0 | 282 |
-| 360d | 2025-12-19 | 6 | 1185 | 198 | 0 | 0 | 637 |
-| last720d | 2024-12-24 | 12 | 2035 | 261 | 0 | 0 | 1047 |
+| 30d | 2026-11-15 | 0 | 90 | 96 | 0 | 0 | 55 |
+| last60d | 2026-10-16 | 0 | 175 | 108 | 0 | 0 | 109 |
+| 90d | 2026-09-16 | 2 | 262 | 124 | 0 | 0 | 164 |
+| last180d | 2026-06-18 | 4 | 475 | 156 | 0 | 0 | 284 |
+| 360d | 2025-12-20 | 6 | 1190 | 200 | 0 | 0 | 639 |
+| last720d | 2024-12-25 | 12 | 2040 | 263 | 0 | 0 | 1048 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for hbase lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:59:39Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:06:11Z._
