@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 7121 · **Open PRs**: 494 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21438
+- **Releases**: 56 · **Merged PRs**: 7122 · **Open PRs**: 500 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21438
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 83 | 101 | 0 | 0 | 55 |
-| last60d | 2026-10-18 | 0 | 178 | 114 | 0 | 0 | 109 |
-| 90d | 2026-09-18 | 2 | 256 | 130 | 0 | 0 | 164 |
-| last180d | 2026-06-20 | 4 | 474 | 160 | 0 | 0 | 284 |
-| 360d | 2025-12-22 | 6 | 1191 | 206 | 0 | 0 | 639 |
-| last720d | 2024-12-27 | 12 | 2043 | 269 | 0 | 0 | 1048 |
+| 30d | 2026-11-18 | 0 | 76 | 107 | 0 | 0 | 55 |
+| last60d | 2026-10-19 | 0 | 177 | 118 | 0 | 0 | 109 |
+| 90d | 2026-09-19 | 2 | 256 | 135 | 0 | 0 | 164 |
+| last180d | 2026-06-21 | 4 | 473 | 165 | 0 | 0 | 284 |
+| 360d | 2025-12-23 | 6 | 1192 | 212 | 0 | 0 | 639 |
+| last720d | 2024-12-28 | 12 | 2044 | 275 | 0 | 0 | 1047 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for hbase lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:33:26Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:35Z._
