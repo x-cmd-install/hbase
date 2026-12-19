@@ -14,11 +14,11 @@ x install hbase
 
 ## Code insight
 
-Total: **1,156,138** lines of code across **5868** files in the top 5 languages.
+Total: **1,156,266** lines of code across **5870** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 937,903 | 258,809 | 151,490 | 5462 |
+| Java | 938,031 | 258,847 | 151,511 | 5464 |
 | Html | 51,029 | 300 | 252 | 17 |
 | Python | 30,401 | 829 | 3,883 | 43 |
 | Xml | 23,964 | 3,710 | 315 | 107 |
@@ -43,26 +43,35 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `rel/2.6.7` (2026-10-14)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 5,576 · **Forks**: 3,402 · **Open issues**: 0 · **Contributors**: 528
+- **Stars**: 5,576 · **Forks**: 3,403 · **Open issues**: 0 · **Contributors**: 528
 
 ## Totals (cumulative)
 
-- **Releases**: 56 · **Merged PRs**: 7122 · **Open PRs**: 500 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21438
+- **Releases**: 56 · **Merged PRs**: 7124 · **Open PRs**: 507 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 21440
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 76 | 107 | 0 | 0 | 55 |
-| last60d | 2026-10-19 | 0 | 177 | 118 | 0 | 0 | 109 |
-| 90d | 2026-09-19 | 2 | 256 | 135 | 0 | 0 | 164 |
-| last180d | 2026-06-21 | 4 | 473 | 165 | 0 | 0 | 284 |
-| 360d | 2025-12-23 | 6 | 1192 | 212 | 0 | 0 | 639 |
-| last720d | 2024-12-28 | 12 | 2044 | 275 | 0 | 0 | 1047 |
+| 30d | 2026-11-19 | 0 | 73 | 114 | 0 | 0 | 57 |
+| last60d | 2026-10-20 | 0 | 175 | 125 | 0 | 0 | 111 |
+| 90d | 2026-09-20 | 2 | 258 | 142 | 0 | 0 | 166 |
+| last180d | 2026-06-22 | 4 | 470 | 172 | 0 | 0 | 286 |
+| 360d | 2025-12-24 | 6 | 1193 | 219 | 0 | 0 | 641 |
+| last720d | 2024-12-29 | 12 | 2045 | 282 | 0 | 0 | 1049 |
+
+## Distribution status
+
+Reported by **47** distros on [repology.org](https://repology.org/project/hbase). **1** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.0.0` | ✅ latest |
+| Nix unstable | `2.6.2` | 🪦 legacy |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for hbase lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:35Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:44:35Z._
