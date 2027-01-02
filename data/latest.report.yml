@@ -7,7 +7,7 @@ about:
   latestVersion: "rel/2.6.7"
   latestRelease: "rel/2.6.7"
   latestPrerelease: "rel/3.0.0-beta-2"
-  collectedAt: 2027-01-01T07:32:11Z
+  collectedAt: 2027-01-02T07:03:16Z
 timeline:
   created: 2014-05-23
   lastCommit: 2026-12-31
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-10-14
   lastPrerelease: 2026-07-17
 popularity:
-  star: 5578
+  star: 5577
   watcher: 376
-  fork: 3405
+  fork: 3404
   release: 56
   contributor: 528
-  pullRequest: 9112
+  pullRequest: 9114
   issue: 0
 language:
   Java: 47092663
@@ -47,63 +47,63 @@ language:
 totalBytes: 54409960
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 59
-    openPR: 123
+    mergedPR: 54
+    openPR: 125
     closedIssue: 0
     openIssue: 0
     commit: 37
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 159
-    openPR: 138
+    mergedPR: 156
+    openPR: 140
     closedIssue: 0
     openIssue: 0
     commit: 98
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 232
-    openPR: 153
+    openPR: 155
     closedIssue: 0
     openIssue: 0
     commit: 148
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 4
-    mergedPR: 428
-    openPR: 185
+    mergedPR: 427
+    openPR: 187
     closedIssue: 0
     openIssue: 0
     commit: 265
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 6
-    mergedPR: 1186
-    openPR: 235
+    mergedPR: 1181
+    openPR: 237
     closedIssue: 0
     openIssue: 0
     commit: 643
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 12
     mergedPR: 2028
-    openPR: 297
+    openPR: 299
     closedIssue: 0
     openIssue: 0
     commit: 1045
 total:
   release: 56
   mergedPR: 7138
-  openPR: 521
+  openPR: 523
   closedIssue: 0
   openIssue: 0
   commit: 21450
 ---
 path: /home/runner/.x-repo/github.com/apache/hbase
-collectedAt: 2027-01-01T07:33:21Z
+collectedAt: 2027-01-02T07:04:12Z
 loc:
   Java:
     code: 938833
